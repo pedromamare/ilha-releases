@@ -6,6 +6,16 @@
     <description>Versões do Ilha</description>
     <language>pt-BR</language>
     <item>
+      <title>Isle 1.1.13</title>
+      <description xml:lang="en"><![CDATA[<h3>What's New</h3><ul><li>Notices in one place: in Settings › The island › Notices you turn each Isle notice on or off (AIs, system and app notifications), or all at once with the “All notices” switch. Calls, timer endings and Calendar reminders still always show.</li><li>Coffee in Awake mode now controls the fans too, not just with the lid closed. Awake and Lid closed each keep their own power.</li><li>Fixed: Islet&#x27;s balloons (“Finished”, limits, resets) showed up even with the notice turned off. They now follow the Notices switches.</li></ul>]]></description>
+      <description xml:lang="pt-BR"><![CDATA[<h3>Novidades</h3><ul><li>Avisos num lugar só: em Ajustes › A ilha › Avisos você liga ou desliga cada aviso do Isle (IAs, sistema e notificações dos apps), ou todos de uma vez com a chave “Todos os avisos”. Chamadas, o fim do timer e os lembretes da Agenda continuam aparecendo sempre.</li><li>Café no modo Acordado agora também controla as ventoinhas, não só com a tampa fechada. Acordado e Até fechado guardam cada um a sua potência.</li><li>Corrigido: os balões da Ilhinha (“Terminou”, limites, resets) apareciam mesmo com o aviso desligado. Agora seguem os interruptores de Avisos.</li></ul>]]></description>
+      <pubDate>Mon, 14 Dec 2026 16:39:09 GMT</pubDate>
+      <sparkle:version>44</sparkle:version>
+      <sparkle:shortVersionString>1.1.13</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <enclosure url="https://github.com/pedromamare/ilha-releases/releases/download/v1.1.13/Isle-1.1.13.dmg" sparkle:edSignature="hrAPW8DZo0X650HANND/rvbWFpWVxzzGS0HAdENHT3zlXNZKRKQgqoYcMZ5yKp8lfvLXPDJ7sk9lQVM6YslXAA==" length="30748514" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>Isle 1.1.12</title>
       <description xml:lang="en"><![CDATA[<h3>What's New</h3><ul><li>Fixed: on the notch and external-display island, the little arrow next to the coffee cup was cut off. It now sits right next to the cup and opens the Sleeps · Awake · Lid closed switch, with the fans.</li></ul>]]></description>
       <description xml:lang="pt-BR"><![CDATA[<h3>Novidades</h3><ul><li>Corrigido: na ilha do notch e do monitor externo, a setinha ao lado da xícara do café saía cortada. Agora ela aparece colada na xícara e abre a chave Dorme · Acordado · Até fechado, com as ventoinhas.</li></ul>]]></description>
