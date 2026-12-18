@@ -6,6 +6,16 @@
     <description>Versões do Ilha</description>
     <language>pt-BR</language>
     <item>
+      <title>Isle 1.2.9</title>
+      <description xml:lang="en"><![CDATA[<h3>What's New</h3><ul><li>Fans on MacBook M5 Pro — &quot;Maximum&quot; works again, including with the lid closed and an external display.</li><li>&quot;Stronger&quot; does its job — On Macs where it had no effect, fans now run midway and speed up if the chip heats up.</li></ul>]]></description>
+      <description xml:lang="pt-BR"><![CDATA[<h3>Novidades</h3><ul><li>Ventoinhas no MacBook M5 Pro — &quot;Máxima&quot; volta a funcionar, também com a tampa fechada e um monitor externo.</li><li>&quot;Mais forte&quot; de verdade — Nos Macs em que ela não fazia efeito, agora gira no meio do caminho e acelera se o chip esquentar.</li></ul>]]></description>
+      <pubDate>Fri, 18 Dec 2026 16:36:57 GMT</pubDate>
+      <sparkle:version>56</sparkle:version>
+      <sparkle:shortVersionString>1.2.9</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <enclosure url="https://github.com/pedromamare/ilha-releases/releases/download/v1.2.9/Isle-1.2.9.dmg" sparkle:edSignature="AQ6pGFRVPbxjzMZ21rJZEkzAtP8cdbEsx7tjK5AC5pi0Fdh4uZB0N0zQhv7KJe5u8JVCPk/3YAkFSsVtC7gdCg==" length="34857164" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>Isle 1.1.15</title>
       <description xml:lang="en"><![CDATA[<h3>What's New</h3><ul><li>Fixed: on the incoming call notice, the caller&#x27;s name and the buttons were cut off (&quot;Decl…&quot;, &quot;Answ…&quot;). Decline and Answer are now red and green circles, like on iPhone, and the name shows in full.</li></ul>]]></description>
       <description xml:lang="pt-BR"><![CDATA[<h3>Novidades</h3><ul><li>Corrigido: no aviso de chamada entrando, o nome de quem liga e os botões saíam cortados (&quot;Recu…&quot;, &quot;Atend…&quot;). Agora Recusar e Atender são círculos vermelho e verde, como no iPhone, e o nome aparece inteiro.</li></ul>]]></description>
